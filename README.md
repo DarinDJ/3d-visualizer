@@ -1,10 +1,8 @@
 # 3D Model Viewer
 
-A desktop 3-D model viewer in Python with no viewer or geometry library behind it. The camera
-matrices, the OBJ / STL / PLY parsers, the mouse interaction and the shaders are all written in this
-repository. The only dependencies are `numpy` (arrays), `PyOpenGL` (raw OpenGL bindings, no scene
-graph) and `glfw` (opens the window and delivers mouse and keyboard events). Nothing from Open3D,
-trimesh, pyrender or three.js is used.
+A desktop 3-D model viewer in Python and OpenGL. It contains the camera matrices, OBJ / STL / PLY
+parsers, mouse interaction and shaders. The dependencies are `numpy` (arrays), `PyOpenGL` (OpenGL
+bindings) and `glfw` (opens the window and delivers mouse and keyboard events).
 
 ![viewer screenshot](docs/screenshot.png)
 
@@ -38,7 +36,7 @@ sections below summarise the core modules.
 
 ### Camera (`viewer/camera.py`)
 
-The camera turns 3-D points into pixels through two matrices that are built by hand:
+The camera turns 3-D points into pixels through two matrices:
 
 ```
 world  --[view matrix V]-->  camera space  --[projection P]-->  clip space  --(divide by w)-->  screen

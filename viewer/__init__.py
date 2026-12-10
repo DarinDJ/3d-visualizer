@@ -1,4 +1,4 @@
-"""A small from-scratch 3-D model viewer.
+"""A small 3-D model viewer.
 
 Modules
     camera     - camera module: view / projection matrices and an orbit camera

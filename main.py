@@ -33,7 +33,7 @@ def default_model() -> str | None:
 
 
 def main(argv=None) -> int:
-    ap = argparse.ArgumentParser(description="A small from-scratch 3-D model viewer.",
+    ap = argparse.ArgumentParser(description="A small 3-D model viewer.",
                                  epilog="Press H inside the viewer for the mouse/keyboard help.")
     ap.add_argument("model", nargs="?", help="mesh file to open (.obj, .stl or .ply)")
     ap.add_argument("--width", type=int, default=1024)
